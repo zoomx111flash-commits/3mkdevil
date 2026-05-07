@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/؟؟؟</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1412744991712743454/1501973816090300566/hacker3bdniga.gif?ex=69fe059f&is=69fcb41f&hm=7c4076e95bc4d0322b6e8e4a65a6579c9956881b939177ff0c48c10172845e2d&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ff0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .image-container img {
+            width: 750px;
+            height: auto;
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7);
+        }
+
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ff0000;
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000;
+            letter-spacing: 4.5px;
+            white-space: pre-wrap;
+        }
+
+        .text {
+            margin-top: 20px;
+            font-size: 3em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1353528260503539772/1447945724217135114/IMG_9475.png?ex=69fde78a&is=69fc960a&hm=a1f5599f9b3b34c281a56a036dab72d45ec4d55543f03c050b6629105c303d48&" alt="Discord Image">
+    </div>
+
+    <audio autoplay loop>
+        <source src="0507.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="text">Hacked By Devil&Vjsrh سيرفركم مليان ثغرات</div>
+
+    <div class="info" id="ip-info">
+        <strong>IP: </strong><span id="ip">Loading...</span><br>
+        <strong>City: </strong><span id="city"></span><br>
+        <strong>Region: </strong><span id="region"></span><br>
+        <strong>Country: </strong><span id="country"></span><br>
+        <strong>Location: </strong><span id="loc"></span><br>
+        <strong>Organization: </strong><span id="org"></span><br>
+        <strong>Timezone: </strong><span id="timezone"></span>
+    </div>
+
+    <div class="text">GG : اما توردها مواريد الابطال ولا استرح وخل المراجل لأهلها : ديفل العم مسكر اي فم</div>
+
+    <script>
+        fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            // تحديث العناصر بناءً على الـ ID
+            document.getElementById('ip').textContent = data.ip;
+            document.getElementById('city').textContent = data.city;
+            document.getElementById('region').textContent = data.region;
+            document.getElementById('country').textContent = data.country;
+            document.getElementById('loc').textContent = data.loc;
+            document.getElementById('org').textContent = data.org;
+            document.getElementById('timezone').textContent = data.timezone;
+        })
+        .catch(error => {
+            console.error('Error fetching IP info:', error);
+            document.getElementById('ip').textContent = "Blocked/Error";
+        });
+    </script>
+
+</body>
+</html>
